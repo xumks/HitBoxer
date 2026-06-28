@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HitBoxer</string>
+    <string name="device_overview">设备总览</string>
+    <string name="device_info">设备资料</string>
+    <string name="device_maintenance">设备保养</string>
+    <string name="device_maintain">设备维修</string>
+    <string name="spares_management">备品管理</string>
+</resources>

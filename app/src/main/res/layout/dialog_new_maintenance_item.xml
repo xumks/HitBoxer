@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rec_corner_top_15_fff">
+
+        <TextView
+            android:id="@id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="25dp"
+            android:text="新增设备保养项目"
+            android:textColor="@color/teal_700"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@id/tv_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_title"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="20dp"
+            android:text="保养类型："
+            android:textColor="#333333"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tv_item_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_title"
+            android:layout_alignBaseline="@id/tv_2"
+            android:layout_marginRight="15dp"
+            android:layout_toRightOf="@id/tv_2"
+            android:background="@drawable/ripple_ddd_rec_fff"
+            android:drawableRight="@mipmap/arrow_bottom"
+            android:drawablePadding="5dp"
+            android:gravity="center"
+            android:paddingVertical="4dp"
+            android:text="月保养"
+            android:textColor="#333333"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@id/tv_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_item_type"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="20dp"
+            android:text="新增项目："
+            android:textColor="#333333"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/et_item"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_item_type"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="15dp"
+            android:layout_toRightOf="@id/tv_3"
+            android:gravity="center"
+            android:textColor="#333333"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@id/tv_ok"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/et_item"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="80dp"
+            android:padding="15dp"
+            android:text="确定"
+            android:textColor="@color/teal_700"
+            android:textSize="13sp" />
+
+</RelativeLayout>

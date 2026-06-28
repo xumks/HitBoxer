@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/ripple_ddd_rec_fff"
+    android:paddingRight="10dp">
+
+    <ImageView
+        android:id="@+id/iv_head"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_margin="10dp"
+        android:src="@mipmap/logo" />
+
+    <TextView
+        android:id="@+id/tv_no"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/iv_head"
+        android:layout_marginTop="10dp"
+        android:text="编号："
+        android:textSize="16sp"
+        android:textColor="@color/teal_700"/>
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/iv_head"
+        android:layout_below="@id/tv_no"
+        android:layout_marginTop="5dp"
+        android:text="名称："
+        android:textSize="16sp"
+        android:textColor="@color/teal_700"/>
+
+    <TextView
+        android:id="@+id/tv_model"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/iv_head"
+        android:layout_below="@id/tv_name"
+        android:layout_marginTop="5dp"
+        android:text="型号："
+        android:textSize="16sp"
+        android:textColor="@color/teal_700"/>
+
+    <TextView
+        android:id="@+id/tv_position"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/iv_head"
+        android:layout_below="@id/tv_model"
+        android:layout_marginTop="5dp"
+        android:text="位置："
+        android:textSize="16sp"
+        android:textColor="@color/teal_700"/>
+</RelativeLayout>

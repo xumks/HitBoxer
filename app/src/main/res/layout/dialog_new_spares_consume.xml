@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="500dp"
+    android:background="@drawable/rec_corner_top_15_fff">
+
+    <TextView
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="新增备品消耗"
+        android:textColor="@color/teal_700"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@id/tv_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="备品型号："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@id/tv_model"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_alignBaseline="@id/tv_1"
+        android:layout_marginRight="15dp"
+        android:layout_toRightOf="@id/tv_1"
+        android:background="@drawable/ripple_ddd_rec_fff"
+        android:drawableRight="@mipmap/arrow_bottom"
+        android:drawablePadding="5dp"
+        android:gravity="center"
+        android:paddingVertical="4dp"
+        android:textColor="#333333"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@id/tv_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_model"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="备品名称："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@id/et_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_model"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="15dp"
+        android:layout_toRightOf="@id/tv_2"
+        android:gravity="center"
+        android:enabled="false"
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@id/tv_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_name"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="备品品牌："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@id/et_brand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_name"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="15dp"
+        android:gravity="center"
+        android:layout_toRightOf="@id/tv_3"
+        android:enabled="false"
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@id/tv_4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_brand"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="消耗数量："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_brand"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="15dp"
+        android:gravity="center"
+        android:layout_toRightOf="@id/tv_4"
+        android:inputType="number"
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tv_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_count"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="10dp"
+        android:padding="15dp"
+        android:text="确定"
+        android:textColor="@color/teal_700"
+        android:textSize="13sp" />
+</RelativeLayout>

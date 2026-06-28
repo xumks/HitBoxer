@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="@color/teal_700"
+    android:paddingTop="5dp">
+
+    <ImageView
+        android:id="@+id/caidan"
+        android:layout_width="25sp"
+        android:layout_height="25sp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="1dp"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_vertical"
+        android:src="@drawable/caidan"
+        android:visibility="invisible"/>
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_vertical"
+        android:textColor="#fff"
+        android:layout_marginEnd="35dp"
+        android:textSize="16sp"/>
+</LinearLayout>

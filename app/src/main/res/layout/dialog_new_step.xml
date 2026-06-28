@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/rec_corner_top_15_fff">
+
+    <TextView
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="新增维修步骤"
+        android:textColor="@color/teal_700"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@id/tv_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="维修内容："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="15dp"
+        android:gravity="center"
+        android:layout_toRightOf="@id/tv_1"
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <com.example.hitboxer.view.RoundImageView
+        android:id="@+id/iv"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+       android:layout_centerHorizontal="true"
+        android:layout_marginLeft="6dp"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/et_content"
+        android:background="@mipmap/icon_photo_add"
+        android:scaleType="centerCrop"
+        app:radius="10dp"
+        app:type="round" />
+
+    <TextView
+        android:id="@id/tv_ok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:background="@drawable/rec_corner_10_018786"
+        android:layout_below="@id/iv"
+        android:gravity="center"
+        android:paddingVertical="10dp"
+        android:text="提交"
+        android:textColor="@color/white" />
+</RelativeLayout>

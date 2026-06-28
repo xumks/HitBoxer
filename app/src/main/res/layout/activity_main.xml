@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/vp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#f2f2f2"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/cb_overview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:checked="true"
+            android:drawableTop="@drawable/sel_overview"
+            android:drawablePadding="5dp"
+            android:enabled="false"
+            android:gravity="center_horizontal"
+            android:paddingVertical="10dp"
+            android:text="@string/device_overview"
+            android:textColor="@color/checked_3a6671_51fbbf"
+            android:textSize="12sp" />
+
+        <CheckBox
+            android:id="@+id/cb_info"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:drawableTop="@drawable/sel_info"
+            android:drawablePadding="5dp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="10dp"
+            android:text="@string/device_info"
+            android:textColor="@color/checked_3a6671_51fbbf"
+            android:textSize="12sp" />
+
+        <CheckBox
+            android:id="@+id/cb_maintenance"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:drawableTop="@drawable/sel_maintenance"
+            android:drawablePadding="5dp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="10dp"
+            android:text="@string/device_maintenance"
+            android:textColor="@color/checked_3a6671_51fbbf"
+            android:textSize="12sp" />
+
+        <CheckBox
+            android:id="@+id/cb_maintain"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:drawableTop="@drawable/sel_maintain"
+            android:drawablePadding="5dp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="10dp"
+            android:text="@string/device_maintain"
+            android:textColor="@color/checked_3a6671_51fbbf"
+            android:textSize="12sp" />
+
+        <CheckBox
+            android:id="@+id/cb_spares"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:button="@null"
+            android:drawableTop="@drawable/sel_spares"
+            android:drawablePadding="5dp"
+            android:gravity="center_horizontal"
+            android:paddingVertical="10dp"
+            android:text="@string/spares_management"
+            android:textColor="@color/checked_3a6671_51fbbf"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rec_corner_top_15_fff">
+
+    <TextView
+        android:id="@id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/teal_700"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:textSize="17sp"
+        android:text="新建设备保养计划"/>
+
+    <TextView
+        android:id="@id/tv_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="20dp"
+        android:text="设备编号："
+        android:textColor="#333333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@id/tv_no"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_below="@id/tv_title"
+        android:layout_toRightOf="@id/tv_1"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/rec_corner_10_stroke_018786"
+        android:gravity="center"
+        android:paddingVertical="10dp"
+        android:hint="选择设备编号"
+        android:textColor="#333"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@id/tv_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="只需要创建一次设备保养计划，以后会自动生成哦"
+        android:layout_below="@id/tv_no"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/teal_700"
+        android:textSize="13sp"/>
+
+    <TextView
+        android:id="@id/tv_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_2"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="150dp"
+        android:padding="15dp"
+        android:text="确定"
+        android:textColor="@color/teal_700"
+        android:textSize="13sp" />
+</RelativeLayout>

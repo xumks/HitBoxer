@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rec_corner_top_15_fff">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/teal_700"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:textSize="19sp"
+        android:text="隐私管理中心"/>
+
+    <TextView
+        android:id="@+id/tv_yinsixieyi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:paddingVertical="10dp"
+        android:paddingHorizontal="35dp"
+        android:background="@drawable/rec_corner_10_018786"
+        android:text="隐私协议"
+        android:textSize="14sp"
+        android:textColor="@color/white"/>
+
+
+    <TextView
+        android:id="@+id/tv_shiyongfangfa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:paddingVertical="10dp"
+        android:paddingHorizontal="35dp"
+        android:background="@drawable/rec_corner_10_018786"
+        android:text="使用方法"
+        android:textSize="14sp"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/tv_banben"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:paddingVertical="10dp"
+        android:paddingHorizontal="35dp"
+        android:background="@drawable/rec_corner_10_018786"
+        android:text="版本信息"
+        android:textSize="14sp"
+        android:textColor="@color/white"/>
+
+    <TextView
+        android:id="@+id/tv_women"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/rec_corner_10_018786"
+        android:layout_marginTop="25dp"
+        android:paddingVertical="10dp"
+        android:paddingHorizontal="35dp"
+        android:layout_marginBottom="35dp"
+        android:text="联系我们"
+        android:textSize="14sp"
+        android:textColor="@color/white"/>
+
+
+</LinearLayout>

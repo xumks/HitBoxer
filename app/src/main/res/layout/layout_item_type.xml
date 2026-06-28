@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tv_month"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="月保养"
+        android:textColor="#333"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/ripple_ddd_rec_fff"/>
+
+    <TextView
+        android:id="@+id/tv_quarter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="季度保养"
+        android:textColor="#333"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/ripple_ddd_rec_fff"/>
+
+    <TextView
+        android:id="@+id/tv_half"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="半年保养"
+        android:textColor="#333"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/ripple_ddd_rec_fff"/>
+
+    <TextView
+        android:id="@+id/tv_year"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="一年保养"
+        android:textColor="#333"
+        android:textSize="14sp"
+        android:padding="10dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/ripple_ddd_rec_fff"/>
+</LinearLayout>
